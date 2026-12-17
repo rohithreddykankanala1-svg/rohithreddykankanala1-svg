@@ -1,49 +1,49 @@
 
-<h1 align="center">Hi 👋, I'm Rohith Reddy</h1>
+<div align="center">
 
-<h3 align="center">Aspiring AI & Machine Learning Developer | B.Tech Student</h3>
+<img src="banner.png" width="100%" alt="ROHITHREDDY Banner">
 
-<p align="center">
-  Passionate about Artificial Intelligence, Machine Learning and Software Development.
-</p>
+# 👋 Hi, I'm ROHITHREDDY
 
----
+### 🚀 Aspiring Full Stack Developer
 
-## 👨‍💻 About Me
-
-- 🎓 B.Tech 2nd Year – CSE (AI & ML)
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 💻 Learning Python, Java, C and Web Development
-- 🚀 Building real-world projects
-- 🌱 Always learning new technologies
-
-## 🛠️ Technical Skills
-
-- Python
-- Java
-- C
-- HTML
-- CSS
-- JavaScript
-- Git & GitHub
-
-## 🚀 My Projects
-
-### 1. NavaCart
-E-commerce shopping website.
-
-### 2. Online Food Ordering System
-DBMS-based project.
-
-### 3. Live Detection App
-AI-based learning project.
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rohithreddykankanala1-svg&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rohithreddykankanala1-svg&layout=compact&theme=tokyonight)
+💻 Passionate about coding, technology and building projects.
 
 ---
 
-<h3 align="center">Thank you for visiting my profile! 🚀</h3>
+### 🛠️ Technical Skills
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js,react,git,github,vscode" />
+
+---
+
+### 👨‍💻 About Me
+
+- 🌱 Currently learning Full Stack Development
+- 💡 Interested in Web Development and AI
+- 🚀 Building new projects and improving my skills
+- 🎯 Working towards becoming a Software Developer
+- 🤝 Open to learning and collaboration
+
+---
+
+### 📊 GitHub Statistics
+
+<img src="https://github-readme-stats.vercel.app/api?username=rohithreddykankanala1-svg&show_icons=true&theme=tokyonight" />
+
+---
+
+### 🔗 Connect With Me
+
+<a href="https://github.com/rohithreddykankanala1-svg">
+<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github">
+</a>
+
+**Thanks for visiting my profile! ⭐**
+
+</div>
+
+
+
+
+
